@@ -1,0 +1,2 @@
+User-agent: facebookexternalhit
+Disallow: /facebook-og-image-test-block/image.jpg
